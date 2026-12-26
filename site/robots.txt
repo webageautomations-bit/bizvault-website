@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bizvault-website.vercel.app/sitemap.xml
+Sitemap: https://www.bizvault.ae/sitemap.xml
